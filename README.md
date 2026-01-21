@@ -86,6 +86,3 @@ python fishgame.py
 Built by **Dharshini M K**
 
 ```
-
-Just say 👍
-```
